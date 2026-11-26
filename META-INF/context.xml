@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Context path="/ConPool" docBase="Welcome to Tomcat" reloadable="true" crossContext="true">
+	<Resource name="jdbc/app" 
+			  auth="Container"
+			  type="javax.sql.DataSource" 
+			 removeAbandonedOnMaintenance="true"
+			  logAbandoned="true"
+			  removeAbandonedTimeout="30" 
+			  maxTotal="1000"
+			  maxIdle="100" 
+			  maxWaitMillis="1500" 
+			  username="root"
+			  password="1234"
+			  driverClassName="com.mysql.jdbc.Driver"
+			  url="jdbc:mysql://localhost:3306/fasalbazar" />		  
+</Context>
